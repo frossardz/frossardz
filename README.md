@@ -19,7 +19,7 @@ Profissional de tecnologia e design com mais de 15 anos construindo interfaces w
 ## Ferramentas
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=linux,bash,ts,docker,nginx,postgres,git,cloudflare,ps,ai,figma,html,css,js&theme=dark" alt="Linux, Bash, TypeScript, Docker, Nginx, PostgreSQL, Git, Cloudflare, Photoshop, Illustrator, Figma, HTML, CSS, JavaScript" />
+  <img src="https://skillicons.dev/icons?i=linux,bash,ts,docker,nginx,postgres,mysql,git,cloudflare,ps,ai,figma,html,css,js&theme=dark" alt="Linux, Bash, TypeScript, Docker, Nginx, PostgreSQL, MySQL, Git, Cloudflare, Photoshop, Illustrator, Figma, HTML, CSS, JavaScript" />
 </p>
 
 ## Contato
